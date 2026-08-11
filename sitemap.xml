@@ -193,8 +193,44 @@
   <!-- Blogs -->
   <url>
     <loc>https://www.mediakidsacademy.com/blogs/</loc>
-    <lastmod>2026-06-30</lastmod>
+    <lastmod>2026-08-14</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mediakidsacademy.com/blogs/why-choose-mediakids-academy-teaching-thailand/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mediakidsacademy.com/blogs/5-classroom-games-thai-students-love/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mediakidsacademy.com/blogs/how-to-build-confidence-as-a-first-time-teacher/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mediakidsacademy.com/blogs/how-to-prepare-first-week-at-school-thailand/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mediakidsacademy.com/blogs/understanding-thai-school-culture-foreign-teachers/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.mediakidsacademy.com/blogs/simple-thai-phrases-foreign-teachers-should-know/</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
