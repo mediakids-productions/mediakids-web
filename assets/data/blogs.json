@@ -1,5 +1,89 @@
 [
   {
+    "title": "Simple Thai Phrases Every Foreign Teacher Should Know",
+    "slug": "simple-thai-phrases-foreign-teachers-should-know",
+    "publishedAt": "2026-08-14T09:00:00+07:00",
+    "displayDate": "14 August 2026",
+    "readTime": "3 min read",
+    "category": {
+      "id": "life-in-thailand",
+      "label": "Life in Thailand"
+    },
+    "excerpt": "Learn simple Thai phrases that can help foreign teachers communicate better in Thai schools and daily life.",
+    "image": "/assets/images/blogs/2026/simple-thai-phrases-foreign-teachers-should-know/01-hero.webp",
+    "imageAlt": "Foreign teacher greeting Thai students with a respectful wai"
+  },
+  {
+    "title": "Understanding Thai School Culture as a Foreign Teacher",
+    "slug": "understanding-thai-school-culture-foreign-teachers",
+    "publishedAt": "2026-08-07T09:00:00+07:00",
+    "displayDate": "7 August 2026",
+    "readTime": "3 min read",
+    "category": {
+      "id": "life-in-thailand",
+      "label": "Life in Thailand"
+    },
+    "excerpt": "A helpful guide for foreign teachers to understand Thai school culture, respect, routines, and classroom expectations.",
+    "image": "/assets/images/blogs/2026/understanding-thai-school-culture-foreign-teachers/01-hero.webp",
+    "imageAlt": "Thai students standing in organized rows during morning assembly"
+  },
+  {
+    "title": "How to Prepare for Your First Week at School",
+    "slug": "how-to-prepare-first-week-at-school-thailand",
+    "publishedAt": "2026-07-24T09:00:00+07:00",
+    "displayDate": "24 July 2026",
+    "readTime": "3 min read",
+    "category": {
+      "id": "teacher-guide",
+      "label": "Teacher Guide"
+    },
+    "excerpt": "A practical guide for new foreign teachers preparing for their first week at a Thai school.",
+    "image": "/assets/images/blogs/2026/how-to-prepare-first-week-at-school-thailand/01-hero.webp",
+    "imageAlt": "Foreign teacher preparing a schedule and lesson notes for the first week at school"
+  },
+  {
+    "title": "How to Build Confidence as a First-Time Teacher",
+    "slug": "how-to-build-confidence-as-a-first-time-teacher",
+    "publishedAt": "2026-07-17T09:00:00+07:00",
+    "displayDate": "17 July 2026",
+    "readTime": "3 min read",
+    "category": {
+      "id": "teacher-guide",
+      "label": "Teacher Guide"
+    },
+    "excerpt": "New to teaching? Learn simple ways to build confidence, manage your classroom, and enjoy your first teaching experience in Thailand.",
+    "image": "/assets/images/blogs/2026/how-to-build-confidence-as-a-first-time-teacher/01-hero.webp",
+    "imageAlt": "First-time foreign teacher preparing lesson materials in a Thai classroom"
+  },
+  {
+    "title": "5 Classroom Games Thai Students Love",
+    "slug": "5-classroom-games-thai-students-love",
+    "publishedAt": "2026-07-10T09:00:00+07:00",
+    "displayDate": "10 July 2026",
+    "readTime": "3 min read",
+    "category": {
+      "id": "esl-teaching-tips",
+      "label": "ESL Teaching Tips"
+    },
+    "excerpt": "Try these five simple and fun classroom games that help Thai students enjoy learning English and participate with confidence.",
+    "image": "/assets/images/blogs/2026/5-classroom-games-thai-students-love/01-hero.webp",
+    "imageAlt": "Thai students enjoying an English classroom game with a foreign teacher"
+  },
+  {
+    "title": "Why Choose MediaKids Academy to Start Your Teaching Journey",
+    "slug": "why-choose-mediakids-academy-teaching-thailand",
+    "publishedAt": "2026-07-03T09:00:00+07:00",
+    "displayDate": "3 July 2026",
+    "readTime": "3 min read",
+    "category": {
+      "id": "mediakids-academy",
+      "label": "MediaKids Academy"
+    },
+    "excerpt": "Learn why MediaKids Academy is a great choice for foreign teachers who want to teach in Thailand with support and guidance.",
+    "image": "/assets/images/blogs/2026/why-choose-mediakids-academy-teaching-thailand/01-hero.webp",
+    "imageAlt": "Foreign teacher receiving friendly onboarding support at a Thai school"
+  },
+  {
     "title": "What to Prepare Before Teaching in Thailand",
     "slug": "what-to-prepare-before-teaching-in-thailand",
     "publishedAt": "2026-06-09T09:00:00+07:00",
