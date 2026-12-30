@@ -25,10 +25,33 @@
     // Build timestamp - update this when deploying new versions
     // Format: YYYYMMDDHHMM (Year-Month-Day-Hour-Minute)
     // Use .agent/scripts/bump_version.py or update-version.ps1 to update automatically
-    const BUILD_VERSION = '202606301651';
+    const BUILD_VERSION = '202612310522';
 
     // Export for reference
     window.SITE_VERSION = BUILD_VERSION;
+
+    // Set to false and bump BUILD_VERSION to return every page to classic mode.
+    const WINTER_2027 = true;
+    if (WINTER_2027 && !document.querySelector('script[src^="/__winter/"]')) {
+        const loadWinter = () => {
+            const style = document.createElement('link');
+            style.rel = 'stylesheet';
+            style.href = '/assets/winter-2027/winter.css?v=' + BUILD_VERSION;
+            style.onload = () => {
+                import('/assets/winter-2027/winter.js?v=' + BUILD_VERSION)
+                    .catch(() => console.warn('Winter decorations unavailable.'));
+            };
+            document.head.append(style);
+        };
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', loadWinter, { once: true });
+        } else {
+            loadWinter();
+        }
+    }
+
+    // Standalone pages do not use the shared stylesheet or script versioning.
+    if (document.currentScript?.hasAttribute('data-seasonal-only')) return;
 
     // Function to update all stylesheet and script links with cache-busting parameter
     function applyCacheBusting() {
