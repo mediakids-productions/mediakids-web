@@ -34,4 +34,34 @@ body.menu-open :is(.mk-cap,.mk-drift,.mk-flight,.mk-sprig,.mk-fall,.mk-widget){v
 body.mk-winter #hero-focus-title{touch-action:pan-y pinch-zoom}
 .mk-anchor{position:relative;display:inline-block;width:0;height:0;vertical-align:baseline;pointer-events:none}
 .mk-anchor canvas{position:absolute;display:block;max-width:none;pointer-events:none}
+body.mk-winter{position:relative}
+.mk-sheet{position:absolute;inset:0;pointer-events:none;overflow:hidden;overflow:clip;z-index:37;overflow-anchor:none}
+.mk-bank,.mk-sheet .mk-sprig{position:absolute;overflow-anchor:none}
+.mk-floor{left:-64px;bottom:-85px;overflow-anchor:none}
+.mk-cap[hidden]{display:none!important}
+#main-header .nav-logo .mk-cap{position:absolute;left:-7px;top:calc(50% - 36px);width:37px;height:auto!important;margin:0!important}
+body.mk-winter :is(.stats-frame,.program-slide){position:relative}
+body.mk-winter .sticky-image-container{overflow:visible}
+body.mk-winter .sticky-image-container img{border-radius:inherit}
+body.mk-winter .mk-bank{pointer-events:none;max-width:none!important}
+body.mk-winter .mk-widget{right:86px}
+@media(max-width:780px),(pointer:coarse){
+ body.mk-winter section:not(#home){content-visibility:visible;contain-intrinsic-size:none}
+ /* On phones the offer photo isn't sticky; it needs no viewport-sized runway. */
+ body.mk-winter #what-we-offer .text-block:last-child{margin-bottom:32px}
+ /* Keep the reveal fades but remove the second, independent scroll motion. */
+ body.mk-winter :is(.journey-step-row,.stats-frame,.gallery-stage,#program-highlights [data-aos],.stat-item){
+  transform:none!important;transition-property:opacity!important
+ }
+ body.mk-winter .journey-step-image-wrap[data-parallax],
+ body.mk-winter .journey-step-row:hover .journey-step-img{transform:none;transition:none}
+ body.mk-winter .blog-card:hover,body.mk-winter .blog-index-grid .blog-card:hover{transform:none}
+ body.mk-winter #main-header,body.mk-winter #main-header.scrolled{height:70px!important;transition:none}
+ body.mk-winter #main-header.scrolled .nav-logo img{transform:none;transition:none}
+ body.mk-winter .mk-widget{right:max(12px,env(safe-area-inset-right,0px))}
+ body.mk-winter #back-to-top{right:auto;left:12px;bottom:calc(35px + env(safe-area-inset-bottom,0px))}
+ body.mk-winter #main-header .nav-logo .mk-cap{top:calc(50% - 33px);transform:rotate(-19deg) scaleX(-1)!important}
+ body.mk-winter .mk-sheet .mk-sprig{transform:none!important}
+ body.mk-winter #hero-focus-title .focus-char{transform:none!important;font-weight:800!important}
+}
 @media print{[class^=mk-]{display:none!important}}
